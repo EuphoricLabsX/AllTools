@@ -1,0 +1,6 @@
+{
+  "name": "AllTools — Everything You Need. One Place.",
+  "description": "56+ fast, privacy-first client-side utilities for Discord communities, developers, writers, students, creators, and everyday tasks by EuphoricLabsX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
